@@ -1,0 +1,18 @@
+@import 'variables';
+@import 'mixins';
+
+.img{
+    @include img
+}
+
+.body{
+    font-family: $font-stack
+}
+
+#rebajas{
+    @include productos
+}
+
+#fyp{
+    @include productos
+}

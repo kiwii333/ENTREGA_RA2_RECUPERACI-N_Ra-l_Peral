@@ -1,0 +1,25 @@
+@mixin img{
+    width: 100px;
+    height: 100px;
+}
+
+@mixin grid($columns,$rows,$gap:10px,$padding:10px){
+    display: grid;
+    grid-template-columns: $columns;
+    grid-template-rows: $rows;
+    gap: $gap;
+    padding: $padding;
+    
+}
+
+@mixin productos{
+    @include grid((4),repeat(1,50px),10px,10px);
+
+    .img{
+        width: 300px;
+        height: 300px;
+    }
+
+
+    
+}
