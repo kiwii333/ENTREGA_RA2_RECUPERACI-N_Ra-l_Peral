@@ -1,34 +1,113 @@
-.img {
-  width: 100px;
-  height: 100px;
+img {
+  width: 300px;
+  height: 200px;
 }
 
 .body {
   font-family: "Inter", sans-serif;
 }
 
-#rebajas {
+.rebajas {
   display: grid;
-  grid-template-columns: 4;
-  grid-template-rows: repeat(1, 50px);
-  gap: 10px;
-  padding: 10px;
+  grid-template-columns: repeat(3, 300px);
+  grid-template-rows: repeat(2, 250px);
+  gap: 100px;
+  padding: 40px;
 }
-#rebajas .img {
+.rebajas .img {
   width: 300px;
   height: 300px;
+}
+.rebajas #info {
+  height: 75px;
+  background: linear-gradient(
+    to bottom,
+    rgb(75, 81, 99) 1%,
+    rgb(43, 20, 211) 30%,
+    rgb(37, 0, 247) 60%
+  );
+}
+.rebajas h3 {
+  margin-left: 15px;
+  color: white;
+}
+.rebajas p {
+  margin-left: 15px;
+  color: white;
 }
 
-#fyp {
+.fyp {
   display: grid;
-  grid-template-columns: 4;
-  grid-template-rows: repeat(1, 50px);
-  gap: 10px;
-  padding: 10px;
+  grid-template-columns: repeat(3, 300px);
+  grid-template-rows: repeat(2, 250px);
+  gap: 100px;
+  padding: 40px;
 }
-#fyp .img {
+.fyp .img {
   width: 300px;
   height: 300px;
+}
+.fyp #info {
+  height: 75px;
+  background: linear-gradient(
+    to bottom,
+    rgb(75, 81, 99) 1%,
+    rgb(43, 20, 211) 30%,
+    rgb(37, 0, 247) 60%
+  );
+}
+.fyp h3 {
+  margin-left: 15px;
+  color: white;
+}
+.fyp p {
+  margin-left: 15px;
+  color: white;
+}
+
+.gradient-color {
+  background: linear-gradient(
+    to bottom,
+    rgb(75, 81, 99) 1%,
+    rgb(43, 20, 211) 30%,
+    rgb(37, 0, 247) 60%
+  );
+}
+
+#precio1 {
+  background: linear-gradient(
+    0deg,
+    white,
+    grey 4%,
+    rgba(247, 140, 0, 0.336) 40%
+  );
+}
+
+#precio2 {
+  background: linear-gradient(
+    0deg,
+    white,
+    grey 4%,
+    rgba(247, 140, 0, 0.336) 40%
+  );
+}
+
+#precio3 {
+  background: linear-gradient(
+    0deg,
+    white,
+    grey 4%,
+    rgba(247, 140, 0, 0.336) 40%
+  );
+}
+
+#precio4 {
+  background: linear-gradient(
+    0deg,
+    white,
+    grey 4%,
+    rgba(247, 140, 0, 0.336) 40%
+  );
 }
 
 /*# sourceMappingURL=main.css.map */

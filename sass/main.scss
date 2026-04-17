@@ -1,7 +1,7 @@
 @import 'variables';
 @import 'mixins';
 
-.img{
+img{
     @include img
 }
 
@@ -9,10 +9,26 @@
     font-family: $font-stack
 }
 
-#rebajas{
+.rebajas{
     @include productos
 }
 
-#fyp{
+.fyp{
     @include productos
+}
+
+#precio1{
+    @include precio
+}
+
+#precio2{
+    @include precio
+}
+
+#precio3{
+    @include precio
+}
+
+#precio4{
+    @include precio
 }
