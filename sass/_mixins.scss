@@ -36,6 +36,8 @@
         color: white;
     }
 
+    
+
 
 
     
@@ -44,3 +46,9 @@
 @mixin precio{
     background:linear-gradient( 0deg,white,grey 4%,rgba(247, 140, 0, 0.336) 40% );
 }
+
+@mixin color-gradient{
+    background: linear-gradient(to bottom, rgb(75, 81, 99) 1%, rgb(43, 20, 211) 30%, rgb(37, 0, 247) 60%);
+    
+}
+
